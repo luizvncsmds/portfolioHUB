@@ -1,1 +1,16 @@
+# Sistema
+.DS_Store
+Thumbs.db
 
+# Editores
+.vscode/
+.idea/
+
+# Variáveis de ambiente e segredos
+.env
+*.key
+*.pem
+
+# Logs e temporários
+*.log
+*.tmp
