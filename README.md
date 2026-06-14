@@ -93,3 +93,13 @@ Informações adicionais
 
 Portfólio desenvolvido como atividade acadêmica utilizando GitHub para apresentação
 profissional digital.
+
+---
+
+## Como Contribuir
+
+1. Clone este repositório.
+2. Crie uma branch para sua alteração: git checkout -b minha-alteracao
+3. Faça commits com mensagens descritivas.
+4. Abra um Pull Request para a branch main.
+5. Aguarde revisão antes do merge.
